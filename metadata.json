@@ -1,0 +1,6 @@
+{
+  "name": "CivicRoot — Grievance Root-Cause Intelligence",
+  "description": "Municipal grievance root-cause clustering, repeat-complaint prevention, and ward hotspot intelligence workbench built for PromptWars x DevLinkHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
